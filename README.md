@@ -8,63 +8,32 @@ Cuenta con un sistema de autenticación robusto y las funcionalidades de calenda
 
 Este repositorio contiene el código de la parte frontend de la aplicación.
 
-## Crear proyecto:
+## Requisitos e instalación
 
-yarn create vite
-yarn
+Utiliza Node 24, la versión indicada en `.nvmrc`, y npm. Desde la raíz del proyecto, instala las dependencias de forma reproducible a partir de `package-lock.json`:
 
-## Instalaciones:
+```bash
+npm ci
+```
 
-### Router
+## Desarrollo y compilación
 
-yarn add react-router-dom
+Para iniciar el servidor de desarrollo:
 
-### Redux
+```bash
+npm run dev
+```
 
-yarn add react-redux
-yarn add @reduxjs/toolkit
+Para compilar la aplicación:
 
-### SweetAlert2
+```bash
+npm run build
+```
 
-yarn add sweetalert2
+## Pruebas
 
-### Calendario
+Para ejecutar las pruebas sin modo de vigilancia:
 
-yarn add react-big-calendar
-yarn add date-fns
-
-### Modal
-
-yarn add react-modal
-
-### Datepicker
-
-yarn add react-datepicker
-
-### Dotenv
-
-yarn add dotenv
-
-### Axios
-
-yarn add axios
-
-### React-beautiful-dnd
-
-yarn add react-beautiful-dnd
-
-### babel-jest
-
-yarn add --dev jest babel-jest @babel/preset-env @babel/preset-react
-
-### testing-library
-
-yarn add --dev @testing-library/react @types/jest jest-environment-jsdom
-
-### testing-library/jest-dom
-
-yarn add --dev @testing-library/jest-dom
-
-### jest-mock-axios
-
-yarn add jest-mock-axios
+```bash
+npm test -- --watchAll=false
+```
